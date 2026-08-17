@@ -1,0 +1,7 @@
+{
+  "event_id": "evt-demo-001",
+  "payment_id": "pay-demo-001",
+  "student_id": "student-demo",
+  "amount": 100,
+  "status": "paid"
+}
